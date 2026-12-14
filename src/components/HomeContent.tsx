@@ -124,7 +124,7 @@ const PARTNERS = [
   {
     name: "Center for Mind, Ethics, and Policy",
     logo: "/partner-nyu-cmep.jpg",
-    href: "https://sites.google.com/nyu.edu/mindethicspolicy",
+    href: "https://nonhumanminds.org/",
   },
 ];
 
