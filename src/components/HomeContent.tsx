@@ -107,7 +107,8 @@ const PARTNERS = [
   },
   {
     name: "Cambridge Digital Minds",
-    logo: "/partner-cdm.png",
+    // ?v=2: logo was replaced in place — bust caches holding the old one.
+    logo: "/partner-cdm.png?v=2",
     href: "https://digitalminds.cam/",
   },
   {
@@ -119,6 +120,11 @@ const PARTNERS = [
     name: "Rethink Priorities",
     logo: "/partner-rethink.png",
     href: "https://rethinkpriorities.org/",
+  },
+  {
+    name: "Center for Mind, Ethics, and Policy",
+    logo: "/partner-nyu-cmep.jpg",
+    href: "https://sites.google.com/nyu.edu/mindethicspolicy",
   },
 ];
 
