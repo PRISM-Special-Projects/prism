@@ -12,7 +12,6 @@ const LINKS = [
   { label: "Our work", href: "#our-work" },
   { label: "Partnerships", href: "#partnerships" },
   { label: "Who we are", href: "#people" },
-  { label: "We're hiring", href: "#opportunities", button: true },
 ];
 
 export function NavMenu() {

@@ -170,12 +170,6 @@ const ADVISORS: { name: string; role: string; trustee?: boolean; href: string }[
 // All hrefs are internal, so they render as in-tab Links (base path added).
 const OPPORTUNITIES = [
   {
-    title: "Head of Programmes",
-    body: "We're hiring a Head of Programmes to lead and grow our field-building portfolio, including the Digital Minds Fellowship, Strategy Workshop, Summer Gathering, and online course, run in partnership with Cambridge Digital Minds. Cambridge, UK preferred; remote considered. To guarantee that your application receives full consideration, please apply by Saturday, October 31st (11:59 PM UK time).",
-    cta: "View role",
-    href: "/head-of-programmes",
-  },
-  {
     title: "Join the team",
     body: "We're a small, growing non-profit scaling our research, operations, and communications. If you want to help build the field of digital minds research, we'd love to hear from you, whether or not there's a role currently advertised.",
     cta: "Get in touch",
