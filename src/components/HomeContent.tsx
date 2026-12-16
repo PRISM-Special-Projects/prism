@@ -75,6 +75,13 @@ const CARDS: {
 // the "Latest episode" tag.
 const EPISODES = [
   {
+    title: "The Psychology of AI Minds",
+    guest: "Winnie Street",
+    img: "/guest-winnie.jpg",
+    pos: "50% 45%",
+    href: "/podcast/winnie-street-the-psychology-of-ai-minds",
+  },
+  {
     title: "Could Granting AI Legal Personhood Make Us Safer?",
     guest: "Peter Salib",
     img: "/guest-peter.jpg",
@@ -87,14 +94,6 @@ const EPISODES = [
     img: "/guest-soenke.jpg",
     pos: "58% 40%",
     href: "/podcast/soenke-ziesche-does-moral-concern-require-ai-to-be-conscious",
-  },
-  {
-    title: "AI Rights and Legal Personhood",
-    guest: "Heather Alexander",
-    // ?v=2: headshot was flipped in place — bust caches holding the old orientation.
-    img: "/guest-heather.jpg?v=2",
-    pos: "50% 40%",
-    href: "/podcast/heather-alexander-ai-rights-and-legal-personhood",
   },
 ];
 
