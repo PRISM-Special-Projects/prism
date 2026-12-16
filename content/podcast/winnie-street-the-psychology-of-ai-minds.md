@@ -62,7 +62,7 @@ We discuss:
 - Han, A. Q., Chalmers, D. J., & Izmailov, P. (2026). [How’s It Going? Reinforcement Learning in Language Models Recruits a Functional Welfare Axis](https://arxiv.org/abs/2605.30232). arXiv.
 - Vaswani, A., et al. (2017). [Attention Is All You Need](https://arxiv.org/abs/1706.03762). Advances in Neural Information Processing Systems.
 
-### Winnie’s personal reading and viewing recommendations
+### Winnie’s personal reading recommendations
 
 - Marks, S., Lindsey, J., & Olah, C. (2026). [The Persona Selection Model: Why AI Assistants Might Behave like Humans](https://alignment.anthropic.com/2026/psm/). Anthropic Alignment Science Blog.
 - de Waal, F. (1999). [Anthropomorphism and Anthropodenial: Consistency in Our Thinking about Humans and Other Animals](https://doi.org/10.5840/philtopics199927122). Philosophical Topics.
